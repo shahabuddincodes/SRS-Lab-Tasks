@@ -1,0 +1,159 @@
+
+[STAKEHOLDER]
+UID: STK-01
+TITLE: Student commuters
+CATEGORY: User
+INTEREST: High
+INFLUENCE: High
+CONCERNS: Getting a seat, avoiding overcrowding and knowing whether the bus is available
+STRATEGY: Manage closely through regular feedback and consultation
+
+[STAKEHOLDER]
+UID: STK-02
+TITLE: University staff commuters
+CATEGORY: User
+INTEREST: High
+INFLUENCE: Medium
+CONCERNS: Reaching the university on time and having reliable transport
+STRATEGY: Keep informed through updates and feedback sessions
+
+[STAKEHOLDER]
+UID: STK-03
+TITLE: Transport in-charge
+CATEGORY: Operator
+INTEREST: High
+INFLUENCE: High
+CONCERNS: Fewer complaints and control over route allotment
+STRATEGY: Manage closely through interviews and regular reviews
+
+[STAKEHOLDER]
+UID: STK-04
+TITLE: Bus drivers
+CATEGORY: User
+INTEREST: High
+INFLUENCE: Medium
+CONCERNS: Clear passenger lists, correct trip information and manageable workloads
+STRATEGY: Keep informed through regular instructions and feedback
+
+[STAKEHOLDER]
+UID: STK-05
+TITLE: Accounts office staff
+CATEGORY: Operator
+INTEREST: High
+INFLUENCE: Medium
+CONCERNS: Accurate fee records and fewer payment disputes
+STRATEGY: Keep informed through regular updates and reviews
+
+[STAKEHOLDER]
+UID: STK-06
+TITLE: University IT department
+CATEGORY: Operator
+INTEREST: Medium
+INFLUENCE: High
+CONCERNS: System reliability, security and manageable technical support
+STRATEGY: Manage closely through technical meetings and reviews
+
+[STAKEHOLDER]
+UID: STK-07
+TITLE: Parents of student commuters
+CATEGORY: Affected
+INTEREST: High
+INFLUENCE: Low
+CONCERNS: Knowing whether their children are travelling safely
+STRATEGY: Keep informed through appropriate transport updates
+
+[STAKEHOLDER]
+UID: STK-08
+TITLE: University gate security staff
+CATEGORY: Affected
+INTEREST: Medium
+INFLUENCE: Low
+CONCERNS: Checking passenger lists and maintaining orderly entry
+STRATEGY: Keep informed through clear instructions and updates
+
+[STAKEHOLDER]
+UID: STK-09
+TITLE: Vice chancellor's office
+CATEGORY: Sponsor
+INTEREST: Low
+INFLUENCE: High
+CONCERNS: University reputation, costs and overall project success
+STRATEGY: Keep satisfied through brief progress reports
+
+[STAKEHOLDER]
+UID: STK-10
+TITLE: Traffic authority
+CATEGORY: Regulator
+INTEREST: Low
+INFLUENCE: High
+CONCERNS: Compliance with transport rules and public safety
+STRATEGY: Keep satisfied through necessary compliance information
+
+[STAKEHOLDER]
+UID: STK-11
+TITLE: Students with mobility needs
+CATEGORY: Affected
+INTEREST: High
+INFLUENCE: Low
+CONCERNS: Accessible transport and fair access to available seats
+STRATEGY: Keep informed and collect their feedback
+
+[STAKEHOLDER]
+UID: STK-12
+TITLE: SMS gateway provider
+CATEGORY: Supplier
+INTEREST: Low
+INFLUENCE: Medium
+CONCERNS: Clear service requirements and reliable service operation
+STRATEGY: Monitor through service agreements and occasional reviews
+
+
+[SECTION]
+UID: SEC-01
+TITLE: Power Interest Grid
+
+KEEP SATISFIED:
+STK-09 - Vice chancellor's office
+Reason: It has high influence but low day-to-day interest.
+
+STK-10 - Traffic authority
+Reason: It has high regulatory influence but low direct interest in daily system operations.
+
+MANAGE CLOSELY:
+STK-01 - Student commuters
+Reason: They have high interest and high influence because they are the main users.
+
+STK-03 - Transport in-charge
+Reason: It has high interest and high influence over transport operations.
+
+STK-06 - University IT department
+Reason: It has high influence over technical decisions and medium interest in the system.
+
+KEEP INFORMED:
+STK-02 - University staff commuters
+Reason: They have high interest but medium influence.
+
+STK-04 - Bus drivers
+Reason: They have high interest in daily transport work but medium influence.
+
+STK-05 - Accounts office staff
+Reason: They have high interest in fee records but medium influence.
+
+STK-07 - Parents of student commuters
+Reason: They have high interest in student transport safety but low influence.
+
+STK-08 - University gate security staff
+Reason: They have medium interest and low influence over the project.
+
+STK-11 - Students with mobility needs
+Reason: They have high interest in accessible transport but low influence.
+
+MONITOR:
+STK-12 - SMS gateway provider
+Reason: It has low interest and medium influence over the project.
+
+[/SECTION]
+
+
+
+
