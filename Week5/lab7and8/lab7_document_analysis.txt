@@ -1,0 +1,76 @@
+# WEEK 5 – LAB 7
+# PART 1: DOCUMENT ANALYSIS
+# PROJECT: UNIRIDE TRANSPORT MANAGEMENT SYSTEM
+
+Document ID: DOC-01
+Documents reviewed:
+1. University transport fee circular
+2. University bus route sheet
+
+## Hidden Rules Identified
+
+RULE-01: Distance-based fee
+The transport fee depends on the distance band:
+- Band A: Up to 10 km
+- Band B: 10 to 20 km
+- Band C: Above 20 km
+
+Source: DOC-01
+Verification: Check the fee circular.
+
+RULE-02: Monthly fee deadline
+The fee is due by the 5th of each month. A late fee applies after the 10th.
+
+Source: DOC-01
+Verification: Check the fee circular.
+
+RULE-03: Seat confirmation
+A seat is held only after the stamped fee slip has been shown.
+
+Source: DOC-01
+Verification: Check the fee circular.
+
+RULE-04: Mid-month cancellation
+A mid-month cancellation does not earn a refund.
+
+Source: DOC-01
+Verification: Check the fee circular.
+
+RULE-05: Staff fee
+Faculty and staff pay half of the student fee.
+
+Source: DOC-01
+Verification: Check the fee circular.
+
+RULE-06: Bus capacity
+Each bus has 40 seats. Standing passengers are not allowed. A trip is full at 40 passengers.
+
+Source: DOC-01
+Verification: Check the route sheet or transport policy.
+
+RULE-07: Waiting time
+A bus waits at most five minutes at a stop beyond its departure time.
+
+Source: DOC-01
+Verification: Check the route sheet.
+
+RULE-08: Route change
+A student holds a seat on one route only. Changing route requires written approval.
+
+Source: DOC-01
+Verification: Check the fee circular or route policy.
+
+## Document Analysis Summary
+
+The documents contain rules about:
+- Transport fees
+- Payment deadlines
+- Seat confirmation
+- Refunds
+- Bus capacity
+- Departure and waiting time
+- Route changes
+
+These rules can be used to identify requirements for UniRide.
+
+Note: Keep a rule only when it is supported by the actual source document. Record any difference between this example and the university's real documents.
